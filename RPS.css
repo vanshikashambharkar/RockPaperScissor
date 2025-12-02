@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(to top left, rgba(255, 68, 0, 0.795),rgba(255, 166, 0, 0.795), rgba(0, 0, 139, 0.795), rgba(0, 0, 255, 0.795));
+}
+
+.main {
+    width: 100%;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.header {
+    width: 100%;
+}
+
+.header img{
+    width: 100%;
+    height: 60vh;
+    /* object-fit: cover; */
+    border: none;
+    border-radius: 18px;
+    margin-bottom: 40px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3),
+                0 0 40px rgba(0, 255, 255, 0.4),
+                0 0 60px rgba(0, 255, 255, 0.3); 
+}
+
+.bottom{
+    width: 100%;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.bottom button{
+    border: 2px solid #0ff;
+    border-radius: 10px;
+    padding: 12px 35px;
+    font-size: 20px;
+    font-weight: 700px;
+    letter-spacing: 1px;
+    background: transparent;
+    color: white;
+    text-shadow: 0 0 10px white;
+    box-shadow: 0 0 10px cyan;
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+.bottom button:hover {
+    transform: translateY(-4px);
+    box-shadow: 
+        0 0 11px #0ff,
+        0 0 15px #0ff,
+        0 0 20px #0ff inset;
+}
+
+#restBtn{
+    border: 2px solid red;
+    color: red;
+    text-shadow: 0 0 10px red;
+    box-shadow: 0 0 10px red;
+}
+#restBtn button:hover {
+    transform: translateY(-4px);
+    box-shadow: 
+        0 0 11px red,
+        0 0 15px red,
+        0 0 20px red inset;
+}
+
+#msg {
+    width: 100%;
+    height: 40px;
+    text-align: center;
+    border: none;
+    border-radius: 18px;
+    background: radial-gradient(circle at top, #0f0c29, #302b63, #24243e);
+    color: #fff;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/*---------------------- For small devices ----------------------------- */
+@media (max-width: 768px) {
+    .header img {
+        height: 40vh;
+    }
+
+    .bottom {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .bottom button {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    #msg {
+        padding: 10px;
+        height: 100px;
+     }
+}
