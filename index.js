@@ -84,3 +84,5 @@ function onReset(){
     paperBtn.style.display = "inline";
     scissorBtn.style.display = "inline";
 }
+
+computerChoice = getComputerChoice();
